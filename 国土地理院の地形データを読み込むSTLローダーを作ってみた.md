@@ -117,11 +117,11 @@
 
 これで読み込み可能ファイルとして「ＳＴＬ （*.stl)」が出てくるので、
 
-fig03
+![](http://livedoor.blogimg.jp/take_z_ultima/imgs/9/5/95bda2bf.jpg)
 
 ダウンロードしてきたファイルを開けばそのままＭｅｓｈオブジェクトとして地形が生成される。
 
-fig02
+![](http://livedoor.blogimg.jp/take_z_ultima/imgs/8/8/8853fcfe-s.jpg)
 
 プログラムについてちょっと書いておくと、このプログラムで記述されている主なものは以下の通りだ。
 
